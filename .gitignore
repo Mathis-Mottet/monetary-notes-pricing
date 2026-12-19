@@ -1,0 +1,7 @@
+.DS_Store
+~$*
+
+# Temporary files and generated client files
+*.laccdb
+app/Fichiers client/*
+!app/Fichiers client/.gitkeep
